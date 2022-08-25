@@ -1,0 +1,48 @@
+## Creating documentation 
+
+This walkthrough will show you how to create and add new documentation to the already existing documentation. The documentation is written in reStructuredText which is a form of Markdown. 
+
+Help with reStructuredText can be found here https://docutils.sourceforge.io/rst.html and a cheat sheet here https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst. 
+
+## Templates 
+
+Templates have been created to help the developer easily start and add documentation. These are found under the `templates` directories. Idenitfy what template you need to add and copy to where you want the new documenation to live. 
+
+For example, if I want to add a new section to the `how_to_guides` called `How to import data`, I will copy `template/section.rst` to `docs/source/how_to_guides/sections/how_to_import_data.rst`. 
+
+## Customizing template 
+
+```
+Title
+----------------
+
+.. [Enter Description Here]
+
+.. / indicates absolute path and will reference /source
+.. image:: /_images/first_align_pipeline.png 
+    :alt: Create first project 
+.. figure:: /_figures/test.png
+    :alt: Figure alt text 
+
+.. [Enter Additional Description]
+```
+
+Title = The name of the subsection that will appear 
+Description = what is this section describing 
+Add corresponding images, figures or videos to help better explain to the user what this section is doing. 
+
+## Adding section to how_to_guides
+
+Inside of `docs/source/how_to_guides` is a file called `how_to_guides.rst`. This file is the main file that brings in all documenation from the `sections`. 
+
+
+Once you are done editing your section, include it here by adding it to the bottom of the include list. 
+```
+.. include:: sections/how_to_import_data.rst
+```
+
+## Submit Changes 
+
+Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct. 
+
+All documentation will be sent through the usual GitHub PR process. 
