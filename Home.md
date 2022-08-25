@@ -6,7 +6,7 @@ Help with reStructuredText can be found here https://docutils.sourceforge.io/rst
 
 ## Templates 
 
-Templates have been created to help the developer easily start and add documentation. These are found under the `templates` directories. Idenitfy what template you need to add and copy to where you want the new documenation to live. 
+Templates have been created to help the developer easily start and add documentation. These are found under the `templates` directory. Identify what template you need to add and copy to where you want the new documentation to live. 
 
 For example, if I want to add a new section to the `how_to_guides` called `How to import data`, I will copy `template/section.rst` to `docs/source/how_to_guides/sections/how_to_import_data.rst`. 
 
@@ -44,5 +44,7 @@ Once you are done editing your section, include it here by adding it to the bott
 ## Submit Changes 
 
 Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct. 
+
+![](https://user-images.githubusercontent.com/95832510/186788977-d6c7c774-f550-481e-a54c-243c02197dc5.png)
 
 All documentation will be sent through the usual GitHub PR process. 
