@@ -27,9 +27,9 @@ Title
 .. [Enter Additional Description]
 ```
 
-Title = The name of the subsection that will appear 
-Description = what is this section describing 
-Add corresponding images, figures or videos to help better explain to the user what this section is doing. 
+- Title = The name of the subsection that will appear 
+- Description = what is this section describing 
+- Add corresponding images, figures or videos to help better explain to the user what this section is doing. 
 
 ## Adding section to how_to_guides
 
