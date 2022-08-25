@@ -43,7 +43,7 @@ Once you are done editing your section, include it here by adding it to the bott
 
 ## Submit Changes 
 
-Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct. 
+Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct by clicking `Details`. 
 
 ![](https://user-images.githubusercontent.com/95832510/186788977-d6c7c774-f550-481e-a54c-243c02197dc5.png)
 
