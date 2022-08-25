@@ -33,7 +33,7 @@ Title
 
 ## Adding section to how_to_guides
 
-Inside of `docs/source/how_to_guides` is a file called `how_to_guides.rst`. This file is the main file that brings in all documenation from the `sections`. 
+Inside of `docs/source/how_to_guides`, is a file called `how_to_guides.rst`. This file is the main file that brings in all documentation from the `sections` directory. 
 
 
 Once you are done editing your section, include it here by adding it to the bottom of the include list. 
