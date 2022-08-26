@@ -28,11 +28,11 @@ Help with reStructuredText can be found here https://docutils.sourceforge.io/rst
 │       ├── index.rst
 ```
 
-- index.rst = front page 
-- conf.py = configuration file for project 
-- _images = place images here 
+- `index.rst` = front page 
+- `conf.py` = configuration file for project 
+- `_images` = place images here 
   - images can be reference inside of your documentation using `/_images/my_+image.png`
-- how_to_guides = documentation section 
+- `how_to_guides` = documentation section 
 
 ## Templates 
 
