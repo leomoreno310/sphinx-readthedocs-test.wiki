@@ -4,6 +4,36 @@ This walkthrough will show you how to create and add new documentation to the al
 
 Help with reStructuredText can be found here https://docutils.sourceforge.io/rst.html and a cheat sheet here https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst. 
 
+## Folder structure
+
+```
+├── docs
+│   ├── Makefile
+│   ├── make.bat
+│   └── source
+│       ├── _images
+│       │   ├── first_align_pipeline.png
+│       │   └── simple_alignment_pipeline.png
+│       ├── _static
+│       │   ├── AG_logo.png
+│       ├── conf.py
+│       ├── how_to_guides
+│       │   ├── how_to_guides.rst
+│       │   └── sections
+│       │       ├── batch_processing.rst
+│       │       ├── connect_s3_bucket.rst
+│       │       ├── debugging.rst
+│       │       ├── reading_logs.rst
+│       │       └── tool_resource_allocation.rst
+│       ├── index.rst
+```
+
+- index.rst = front page 
+- conf.py = configuration file for project 
+- _images = place images here 
+  - images can be reference inside of your documentation using `/_images/my_+image.png`
+- how_to_guides = documentation section 
+
 ## Templates 
 
 Templates have been created to help the developer easily start and add documentation. These are found under the `templates` directory. Identify what template you need to add and copy to where you want the new documentation to live. 
