@@ -61,7 +61,7 @@ Title
 - Description = what is this section describing 
 - Add corresponding images, figures or videos to help better explain to the user what this section is doing. 
 
-## Adding section to how_to_guides
+## Adding subsection to how_to_guides
 
 Inside of `docs/source/how_to_guides`, is a file called `how_to_guides.rst`. This file is the main file that brings in all documentation from the `sections` directory. 
 
