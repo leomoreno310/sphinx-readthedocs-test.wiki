@@ -71,6 +71,23 @@ Once you are done editing your section, include it here by adding it to the bott
 .. include:: sections/how_to_import_data.rst
 ```
 
+## Adding new section 
+
+Similar to above, you would create a similar folder structure to `how_to_guides`.
+
+```
+docs/source/new_section
+├── new_section.rst
+└── sections
+    ├── test.rst
+``` 
+
+Next you will edit the `index.rst`, by adding: 
+```
+new_section/new_section
+```
+
+Your new section should now be visible on the front page. 
 ## Submit Changes 
 
 Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct by clicking `Details`. 
