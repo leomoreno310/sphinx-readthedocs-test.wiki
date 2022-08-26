@@ -87,7 +87,8 @@ Next you will edit the `index.rst`, by adding:
 new_section/new_section
 ```
 
-Your new section should now be visible on the front page. 
+This would cause your new section to be visible on the front page along with any subsequent subsections. 
+
 ## Submit Changes 
 
 Once PR has been submitted, an automatic build is deployed so you can preview your changes and confirm they look correct by clicking `Details`. 
